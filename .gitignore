@@ -1,0 +1,18 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 运行与测试日志
+logs/
+
+# 本地离线语音模型与大文件（保留在本地以保证语音功能可运行，不上传到 GitHub）
+models/
+*.rar
+*.zip
+*.pt
+
+# 临时备份
+*.bak
+
+# 若准备建 Public 公开仓库，可取消下一行注释以隐藏实验室局域网 IP 和串口序列号
+# hardware_config.json

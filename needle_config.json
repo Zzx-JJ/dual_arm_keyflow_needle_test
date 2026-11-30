@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "interface": "canalystii",
+  "device": 0,
+  "channel": 0,
+  "bitrate": 1000000,
+  "mm_per_motor_degree": 0.004674989,
+  "ready_z_mm": 40.0,
+  "final_z_mm": 40.0,
+  "second_right_retreat_speed_percent": 2,
+  "lift_speed_mm_s": 8.0,
+  "z_tolerance_mm": 0.03,
+  "reply_timeout_s": 0.3,
+  "move_timeout_s": 60.0,
+  "clamp_timeout_s": 6.0,
+  "points": [
+    {"depth_mm": 8.0, "first_depth_mm": 2.0, "first_speed_mm_s": 4.0,
+     "first_time_s": 2.5, "second_speed_mm_s": 3.0, "after_insertion": "lift_40"},
+    {"depth_mm": 13.0, "first_depth_mm": 2.0, "first_speed_mm_s": 4.0,
+     "first_time_s": 2.5, "second_speed_mm_s": 3.0, "after_insertion": "lift_40"}
+  ],
+  "final_action": "hold_40_clamped_after_both_arms_home"
+}

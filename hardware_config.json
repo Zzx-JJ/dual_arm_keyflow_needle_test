@@ -1,0 +1,58 @@
+{
+  "arms": {
+    "left": {
+      "ip": "192.168.10.18",
+      "port": 8080,
+      "tool": "left_new2",
+      "tool_pose_m_rad": [
+        -0.044806,
+        0.026781,
+        0.270838,
+        -0.695,
+        0.549,
+        1.588
+      ],
+      "workspace_min_m": null,
+      "workspace_max_m": null
+    },
+    "right": {
+      "ip": "192.168.10.19",
+      "port": 8080,
+      "tool": "needle_new",
+      "tool_pose_m_rad": [
+        0.000333,
+        0.08272,
+        0.194247,
+        0.0,
+        0.0,
+        0.522
+      ],
+      "workspace_min_m": null,
+      "workspace_max_m": null
+    }
+  },
+  "serial": {
+    "motor_port": "/dev/serial/by-id/usb-HDSC_CDC_Device_00000000050C-if00",
+    "baud": 921600,
+    "motor_timeout_s": 0.3
+  },
+  "motion": {
+    "period_s": 0.02,
+    "timeout_s": 35.0,
+    "position_tolerance_m": 0.001,
+    "rotation_tolerance_rad": 0.015,
+    "joint_tolerance_deg": 0.2
+  },
+  "motor": {
+    "open_limit_rad": 0.0,
+    "close_limit_rad": 9.0,
+    "close_speed_rad_s": 0.8,
+    "open_speed_rad_s": 0.8,
+    "max_torque_nm": 0.45,
+    "kp": 22.0,
+    "kd": 1.2,
+    "position_margin_rad": 0.25,
+    "ready_frames": 3,
+    "max_hold_seconds": 300.0
+  }
+}

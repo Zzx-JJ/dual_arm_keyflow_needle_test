@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "mode": "no_needle_dwell",
+  "hold_seconds": 5.0,
+  "second_right_retreat_speed_percent": 2,
+  "speech_mode": "fixed_demo_not_force_control",
+  "start_text": "扎针开始。",
+  "end_text": "扎针结束。",
+  "left_arrival_text": "下压力已到达阈值，可开始撑皮",
+  "stretch_complete_text": "触觉传感器反馈到横向力已到阈值，撑皮完成"
+}

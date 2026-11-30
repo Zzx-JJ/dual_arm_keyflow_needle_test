@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>三轴力监测</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body><main>
+<section class="connection panel" aria-label="数据连接">
+  <div class="section-label"><span class="number">01</span> 数据连接</div>
+  <div class="connection-controls">
+    <label>传感器串口<select id="port"><option value="">请选择传感器串口</option></select></label>
+    <button id="refresh" class="secondary">刷新串口</button>
+    <label>解码<select id="decode"><option value="gen3">现有 gen3 解码</option><option value="gen4">gen4（需确认编码）</option></select></label>
+    <button id="connect">连接传感器</button><button id="disconnect" class="secondary">断开</button><button id="demo" class="ghost">演示数据</button>
+  </div>
+  <p class="hint">沿用原工程：一块高速通信板、两片 M3025、921600 baud。请按设备标识选择传感器，勿选押手电机端口。</p>
+  <div class="connection-state" role="status"><span id="source-badge" class="badge">未连接传感器</span><span id="status-detail">等待选择传感器串口</span></div>
+  <div id="message" role="alert" class="message hidden"></div>
+</section>
+<section class="forces" aria-label="力变化">
+  <div class="chart-toolbar"><div><span class="number">02</span><strong>力变化</strong><span class="axis-key"><i class="x">● Fx</i><i class="y">● Fy</i><i class="z">● Fz</i></span></div><div class="tools"><select id="axes" aria-label="力显示方式"><option value="absolute">原始合力</option></select><select id="window" aria-label="曲线窗口"><option value="30">最近 30 秒</option><option value="60">最近 60 秒</option><option value="120">最近 120 秒</option></select></div></div>
+  <article class="sensor panel stale" id="sensor-0">
+    <div class="sensor-heading"><div><span class="sensor-index">A</span><strong id="module-0">传感器 1</strong></div><span class="unit">单位 N</span></div>
+    <div class="axis-values"><div><span class="x">X / Fx</span><strong id="fx-0">—</strong></div><div><span class="y">Y / Fy</span><strong id="fy-0">—</strong></div><div><span class="z">Z / Fz</span><strong id="fz-0">—</strong></div></div>
+    <canvas id="plot-0" aria-label="传感器1三轴力变化曲线"></canvas>
+    <div class="sensor-footer"><span id="origin-0">软件基线：未设置</span><span>传感器本体坐标</span></div>
+  </article>
+  <article class="sensor panel stale" id="sensor-1">
+    <div class="sensor-heading"><div><span class="sensor-index">B</span><strong id="module-1">传感器 2</strong></div><span class="unit">单位 N</span></div>
+    <div class="axis-values"><div><span class="x">X / Fx</span><strong id="fx-1">—</strong></div><div><span class="y">Y / Fy</span><strong id="fy-1">—</strong></div><div><span class="z">Z / Fz</span><strong id="fz-1">—</strong></div></div>
+    <canvas id="plot-1" aria-label="传感器2三轴力变化曲线"></canvas>
+    <div class="sensor-footer"><span id="origin-1">软件基线：未设置</span><span>传感器本体坐标</span></div>
+  </article>
+</section>
+</main></body></html>

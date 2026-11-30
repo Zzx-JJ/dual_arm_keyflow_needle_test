@@ -1,0 +1,5 @@
+vosk==0.3.45
+sounddevice==0.5.6
+pyttsx3==2.99
+# Used to extract the supplied RAR model with system libarchive, not at runtime.
+libarchive-c==5.3
